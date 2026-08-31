@@ -1,0 +1,78 @@
+{
+  "project_info": {
+    "project_number": "124730858412",
+    "project_id": "technext96-tailor-app",
+    "storage_bucket": "technext96-tailor-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124730858412:android:cd3174533284045fcab809",
+        "android_client_info": {
+          "package_name": "com.technext96.darzi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "124730858412-27nesv5rlenkn5ti35g0v0qftmgrbsil.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.technext96.darzi",
+            "certificate_hash": "a31427c1ea6d78adf11eee7e8ff0e863399457e9"
+          }
+        },
+        {
+          "client_id": "124730858412-9ifuadjukqa43t1vekr7jpre64bt85h4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.technext96.darzi",
+            "certificate_hash": "26060f137ecb17584c9989b030174a4f4461cc0d"
+          }
+        },
+        {
+          "client_id": "124730858412-binjgbl2lorr3is96cm91sr2mf25gcq6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.technext96.darzi",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "124730858412-t6514r8g3h257vjdu8okfigmlu8db53t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.technext96.darzi",
+            "certificate_hash": "aac1a3fe61f1425c4809c6b4bdec18dfa8df79fa"
+          }
+        },
+        {
+          "client_id": "124730858412-kjpfqa5g16q2eq5t9tj1iltekb8t2vo5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjPNKfuZ1TD2r_6vABCcCHcqOJPuS4skc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "124730858412-kjpfqa5g16q2eq5t9tj1iltekb8t2vo5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "124730858412-n90ieems2150qqsd2h9nsgg345rn7uc0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.technext96.darzi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
