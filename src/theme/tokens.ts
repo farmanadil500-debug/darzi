@@ -55,11 +55,11 @@ export const statusStyle = [
 
 export const radius = {
   chip: 999,
-  sm: adjust(12),
+  sm: adjust(10),
   md: adjust(14),
-  lg: adjust(16),
-  xl: adjust(20),
-  sheet: adjust(24),
+  lg: adjust(18),
+  xl: adjust(22),
+  sheet: adjust(26),
 } as const;
 
 export const space = {
@@ -68,7 +68,16 @@ export const space = {
   md: adjust(12),
   lg: adjust(16),
   xl: adjust(22),
-  xxl: adjust(26),
+  xxl: adjust(28),
+} as const;
+
+/** Shared type rhythm keeps dense operational screens easy to scan. */
+export const type = {
+  caption: adjust(11),
+  body: adjust(14),
+  bodyLarge: adjust(16),
+  title: adjust(26),
+  display: adjust(34),
 } as const;
 
 export const fonts = {

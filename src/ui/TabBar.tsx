@@ -30,6 +30,7 @@ export function makeTabBar(
           backgroundColor: color.surface,
           borderTopWidth: 1,
           borderTopColor: color.border,
+          paddingTop: adjust(5, 'height'),
           paddingBottom: insets.bottom,
         }}>
         {state.routes.map((route, i) => {
@@ -54,7 +55,8 @@ export function makeTabBar(
                 justifyContent: 'center',
                 paddingTop: adjust(8, 'height'),
                 paddingBottom: isUr ? adjust(8, 'height') : adjust(6, 'height'),
-                gap: adjust(2, 'height'),
+                gap: adjust(3, 'height'),
+                minHeight: adjust(52, 'height'),
               }}>
               {icons[i] === '₹' || icons[i] === '$' ? (
                 <View style={{ height: adjust(22, 'height'), justifyContent: 'center', alignItems: 'center' }}>

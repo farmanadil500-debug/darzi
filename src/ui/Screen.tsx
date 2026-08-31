@@ -95,11 +95,13 @@ export function TopBar({
   onBack,
   right,
   progress,
+  rightAction,
 }: {
   caption?: string;
   title: string;
   onBack?: () => void;
   right?: React.ReactNode;
+  rightAction?: React.ReactNode;
   /** 0..1 — renders the gold step rail beneath the bar */
   progress?: number;
 }) {
@@ -110,9 +112,9 @@ export function TopBar({
       <View
         style={{
           backgroundColor: color.green,
-          paddingHorizontal: adjust(20),
-          paddingTop: isUr ? adjust(14, 'height') : adjust(14, 'height'),
-          paddingBottom: isUr ? adjust(18, 'height') : adjust(18, 'height'),
+          paddingHorizontal: adjust(22),
+          paddingTop: isUr ? adjust(16, 'height') : adjust(16, 'height'),
+          paddingBottom: isUr ? adjust(20, 'height') : adjust(20, 'height'),
           gap: adjust(3, 'height'),
         }}>
         {!!caption && (
@@ -139,9 +141,9 @@ export function TopBar({
             style={{ flex: 1, paddingBottom: isUr ? adjust(6, 'height') : 0 }}>
             {title}
           </Txt>
-          {!!right && (
+          {!!(right || rightAction) && (
             <Row gap={6} align="center">
-              {right}
+              {right ?? rightAction}
             </Row>
           )}
         </Row>

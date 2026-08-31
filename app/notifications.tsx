@@ -374,7 +374,7 @@ export default function Notifications() {
                       {n.details ? (
                         <Txt
                           size={adjust(12.5)}
-                          weight="normal"
+                          weight="regular"
                           colour="#706B5E"
                           numberOfLines={2}>
                           {n.details}
