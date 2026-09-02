@@ -79,7 +79,7 @@ export function Body({
   return (
     <KeyboardAwareScrollView
       style={{ flex: 1 }}
-      contentContainerStyle={{ padding: adjust(pad), paddingBottom: adjust(pad + extraBottom, 'height'), gap: gap ? adjust(gap, 'height') : 0 }}>
+      contentContainerStyle={{ padding: adjust(pad), paddingTop: adjust(pad + 4, 'height'), paddingBottom: adjust(pad + extraBottom, 'height'), gap: gap ? adjust(gap, 'height') : adjust(6, 'height') }}>
       {children}
     </KeyboardAwareScrollView>
   );

@@ -56,7 +56,9 @@ export function makeTabBar(
                 paddingTop: adjust(8, 'height'),
                 paddingBottom: isUr ? adjust(8, 'height') : adjust(6, 'height'),
                 gap: adjust(3, 'height'),
-                minHeight: adjust(52, 'height'),
+                minHeight: adjust(56, 'height'),
+                borderTopWidth: focused ? 3 : 0,
+                borderTopColor: focused ? color.gold : 'transparent',
               }}>
               {icons[i] === '₹' || icons[i] === '$' ? (
                 <View style={{ height: adjust(22, 'height'), justifyContent: 'center', alignItems: 'center' }}>
