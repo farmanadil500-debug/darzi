@@ -115,7 +115,9 @@ export function TopBar({
           paddingHorizontal: adjust(22),
           paddingTop: isUr ? adjust(16, 'height') : adjust(16, 'height'),
           paddingBottom: isUr ? adjust(20, 'height') : adjust(20, 'height'),
-          gap: adjust(3, 'height'),
+          gap: adjust(4, 'height'),
+          borderBottomWidth: 1,
+          borderBottomColor: color.goldBorderSoft,
         }}>
         {!!caption && (
           <Cap

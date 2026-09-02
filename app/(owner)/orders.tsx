@@ -384,15 +384,16 @@ export default function Orders() {
             padded={false}
             onPress={() => router.push(`/order/${o.id}`)}
             style={{
-              borderRadius: 16,
+              borderRadius: radius.lg,
               overflow: 'hidden',
               backgroundColor: color.surface,
               borderWidth: 1,
               borderColor: color.border,
-              shadowColor: '#000',
-              shadowOpacity: 0.04,
-              shadowRadius: 6,
-              elevation: 2,
+              shadowColor: color.green,
+              shadowOpacity: 0.08,
+              shadowOffset: { width: 0, height: 3 },
+              shadowRadius: 10,
+              elevation: 3,
             }}>
             <Col gap={adjust(10, 'height')} style={{ padding: adjust(16) }}>
               {/* Top Line: #1255  Government School ........ Date */}
@@ -424,10 +425,12 @@ export default function Orders() {
                 {/* Status Badge (Warm Beige Pill) */}
                 <View
                   style={{
-                    backgroundColor: '#F3EFE6',
+                    backgroundColor: late ? color.dangerBg : color.greenBg,
                     borderRadius: radius.chip,
                     paddingHorizontal: adjust(14),
-                    paddingVertical: adjust(5, 'height'),
+                    paddingVertical: adjust(6, 'height'),
+                    borderWidth: 1,
+                    borderColor: late ? color.dangerBorder : color.border,
                     alignSelf: 'center',
                   }}>
                   <Txt
